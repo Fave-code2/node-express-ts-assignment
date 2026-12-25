@@ -1,0 +1,17 @@
+{
+  "name": "node-assignment",
+  "version": "1.0.0",
+  "description": "Express assignment using memory",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "author": "Marvel",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
